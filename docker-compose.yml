@@ -1,0 +1,25 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: chat_postgres_py314
+    restart: always
+    environment:
+      POSTGRES_USER: chat
+      POSTGRES_PASSWORD: chat
+      POSTGRES_DB: chat_app
+    ports:
+      - "5432:5432"
+    volumes:
+      - chat_postgres_py314_data:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7
+    container_name: chat_redis_py314
+    restart: always
+    ports:
+      - "6379:6379"
+
+volumes:
+  chat_postgres_py314_data:

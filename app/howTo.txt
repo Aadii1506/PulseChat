@@ -1,0 +1,6 @@
+run it in terminal before start
+chat\Scripts\activate
+
+docker compose up -d
+
+python -m uvicorn app.main:app --reload --port 8000

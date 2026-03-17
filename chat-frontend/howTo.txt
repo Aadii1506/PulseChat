@@ -1,0 +1,4 @@
+npm run dev
+
+to update sql tables:
+docker exec -it chat_postgres_py314 psql -U chat -d chat_app
